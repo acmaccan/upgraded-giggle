@@ -14,12 +14,12 @@ Este es un Trabajo Práctico para la materia de Desarrollo de Sistemas Web (Fron
 - [x] Archivo "README.md" creado con descripción del TP y este checklist
 
 ### Repositorio y Publicación
-- [ ] Repositorio en GitHub creado
-- [ ] Proyecto subido al repositorio
-- [ ] Proyecto publicado utilizando GitHub Pages
-- [ ] En el "README.md" se indica la URL de GitHub Pages
+- [x] Repositorio en GitHub creado
+- [x] Proyecto subido al repositorio
+- [x] Proyecto publicado utilizando GitHub Pages
+- [x] En el "README.md" se indica la URL de GitHub Pages
 
-**URL de GitHub Pages**: (Pendiente de configuración)
+**URL de GitHub Pages**: https://acmaccan.github.io/upgraded-giggle/
 
 ### Uso de Google Fonts
 - [x] Enlace a Google Fonts incluido en la sección "head" del HTML
