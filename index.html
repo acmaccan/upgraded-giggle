@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- Meta etiquetas de configuración: Definen el charset y viewport para asegurar compatibilidad
+         Mejora futura: Agregar meta tags de SEO (description, keywords) y Open Graph para redes sociales -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Portafolio Personal</title>
+    
+    <!-- Vinculación de archivo CSS: Importa los estilos personalizados y responsivos del proyecto -->
+    <link rel="stylesheet" href="css/styles.css">
+    
+    <!-- Google Fonts: Importa tipografías personalizadas para mejorar la identidad visual -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- ENCABEZADO DEL SITIO: Sección introductoria con título y subtítulo del portafolio
+         Propósito: Impacto visual inicial y presentación profesional del desarrollador
+         Mejora futura: Agregar un logo/imagen de marca -->
+    <header>
+        <div class="container">
+            <h1>Mi Portfolio</h1>
+            <p class="subtitulo">Desarrolladora FullStack</p>
+        </div>
+    </header>
+
+    <!-- BARRA DE NAVEGACIÓN: Enlaces principales para navegar por todas las secciones
+         Propósito: Facilitar la navegación entre secciones del portafolio
+         Mejora futura: Implementar menú hamburguesa responsive -->
+    <nav>
+        <ul>
+            <li><a href="#sobre-mi">Sobre mí</a></li>
+            <li><a href="#tarjetas">Habilidades blandas</a></li>
+            <li><a href="#habilidades">Habilidades técnicas</a></li>
+            <li><a href="#películas">Películas Favoritas</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <!-- SECCIÓN PRINCIPAL -->
+    <main>
+        <!-- SECCIÓN: Presentación Personal - Presentación con foto y descripción profesional
+             Propósito: Introducir quién soy, mi misión y mis intereses en desarrollo
+             Mejora futura: Agregar download de CV -->
+        <section id="sobre-mi" class="seccion">
+            <div class="container">
+                <h2>Sobre mí</h2>
+                <div class="contenido-sobre-mi">
+                    <img src="img/about-me.jpg" alt="Foto de perfil personal">
+                    <p>
+                        Desarrolladora fullstack con algunos años de experiencia en el sector educativo.<br/> 
+                        Me interesa escribir código claro y legible, que sea fácil de mantener, escalar y transmitir.<br/>
+                        Me parece fundamental para trabajar en equipo y de manera colaborativa.<br/>
+                        Sigo creciendo en este ámbito. Mi misión es crear soluciones tecnológicas que transformen la educación, creo que la tecnología tiene mucho para aportar a la educación.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN: Habilidades Blandas - Tarjetas que destacan soft skills
+             Propósito: Mostrar capacidades interpersonales y de liderazgo relevantes para el desarrollo -->
+        <section id="tarjetas" class="seccion">
+            <div class="container">
+                <h2>Habilidades Blandas</h2>
+                <div class="tarjetas">
+                    <div class="tarjeta">
+                        <img src="img/card-01.jpg" alt="Trabajo colaborativo">
+                        <h3>Trabajo Colaborativo</h3>
+                        <p>Experiencia en trabajo en equipo, adaptándome a diferentes dinámicas grupales y aportando valor en proyectos multidisciplinarios.</p>
+                    </div>
+                    <div class="tarjeta">
+                        <img src="img/card-02.jpg" alt="Comunicación efectiva">
+                        <h3>Comunicación Efectiva</h3>
+                        <p>Habilidad para transmitir ideas de manera clara y concisa, adaptando el mensaje según la audiencia y facilitando la comprensión mutua.</p>
+                    </div>
+                    <div class="tarjeta">
+                        <img src="img/card-03.jpg" alt="Resolución de problemas">
+                        <h3>Resolución de Problemas</h3>
+                        <p>Capacidad analítica para identificar desafíos, evaluar alternativas y proponer soluciones innovadoras y efectivas.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN: Habilidades Técnicas - Listado organizado de tecnologías que domino y deseo aprender
+             Propósito: Mostrar stack tecnológico actual y aprendizaje futuro -->
+        <section id="habilidades" class="seccion">
+            <div class="container">
+                <h2>Habilidades Técnicas</h2>
+                <div class="habilidades-grid">
+                    <div class="grupo-habilidades">
+                        <h3>Tecnologías que domino</h3>
+                        <ul>
+                            <li>TypeScript</li>
+                            <li>React</li>
+                            <li>NestJS</li>
+                            <li>SQL / NoSQL</li>
+                            <li>GraphQL</li>
+                        </ul>
+                    </div>
+                    <div class="grupo-habilidades">
+                        <h3>Tecnologías a aprender</h3>
+                        <ul>
+                            <li>Docker</li>
+                            <li>Kubernetes</li>
+                            <li>Terraform</li>
+                            <li>AWS</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN: Películas Favoritas - Galería de 3 películas con imágenes y comentarios -->
+        <section id="películas" class="seccion">
+            <div class="container">
+                <h2>Películas Favoritas</h2>
+                <div class="peliculas-grid">
+                    <div class="pelicula">
+                        <img src="img/tracks.jpg" alt="Tracks - Película de aventura y supervivencia">
+                        <h3>Tracks</h3>
+                        <p>Una historia sobre perseverancia y autodescubrimiento en el desierto australiano. El viaje de la protagonista es un testimonio de espíritu humano y conexión con la naturaleza.</p>
+                    </div>
+                    <div class="pelicula">
+                        <img src="img/perfect-days.jpg" alt="Perfect Days - Película contemplativa">
+                        <h3>Perfect Days</h3>
+                        <p>Una obra de Wim Wenders que hace énfasis en la belleza de la sencillez de la vida cotidiana. La cinematografía cautiva acompañado de un mensaje profundamente humanista.</p>
+                    </div>
+                    <div class="pelicula">
+                        <img src="img/nyad.jpg" alt="Nyad - Película de determinación y amistad">
+                        <h3>Nyad</h3>
+                        <p>La historia de Diana Nyad y su viaje nadando. Una película que muestra la importancia de cumplir un deseo a cualquier edad.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN: Formulario de Contacto - Formulario básico para que visitantes se comuniquen
+             Propósito: Facilitar el contacto directo desde el portafolio
+             Mejora futura: Implementar validación JavaScript, agregar reCAPTCHA -->
+        <section id="contacto" class="seccion">
+            <div class="container">
+                <h2>Contacto</h2>
+                <form class="formulario-contacto">
+                    <div class="grupo-formulario">
+                        <label for="nombre">Nombre:</label>
+                        <input type="text" id="nombre" name="nombre" required>
+                    </div>
+                    <div class="grupo-formulario">
+                        <label for="apellido">Apellido:</label>
+                        <input type="text" id="apellido" name="apellido" required>
+                    </div>
+                    <div class="grupo-formulario">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="grupo-formulario">
+                        <label for="telefono">Teléfono:</label>
+                        <input type="tel" id="telefono" name="telefono">
+                    </div>
+                    <button type="submit" class="boton-submit">Enviar Mensaje</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- POP-UP DE SORPRESA: Modal que muestra un gatito aleatorio al enviar el formulario -->
+    <div id="popup-gatito" class="popup-gatito">
+        <div class="contenido-popup">
+            <h2>¡Ganaste un gatito!</h2>
+            <img id="imagen-gatito" src="" alt="Gatito aleatorio">
+            <button class="boton-cerrar-popup" onclick="cerrarPopup()">Cerrar</button>
+        </div>
+    </div>
+
+    <!-- PIE DE PÁGINA: Sección final con información adicional
+         Propósito: Proporcionar enlaces a redes sociales y cierre visual del sitio -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Mi Portafolio. Todos los derechos reservados.</p>
+            <div class="redes-sociales">
+                <a href="#" aria-label="LinkedIn">LinkedIn</a>
+                <a href="#" aria-label="GitHub">GitHub</a>
+                <a href="#" aria-label="Twitter">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script externo -->
+    <script src="js/script.js"></script>
+</body>
+</html>
